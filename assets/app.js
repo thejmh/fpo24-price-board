@@ -20,7 +20,10 @@
     if (window.parent === window) return;
     var mainEl = document.querySelector('main.wrap');
     if (!mainEl) return;
-    var h = Math.ceil(mainEl.getBoundingClientRect().bottom) + 20;
+    // main 안 마지막 요소(푸터)의 아래쪽 + 푸터 margin-bottom(30px) 보정 → iframe 안에 스크롤바가 생기지 않음
+    var footEl = mainEl.querySelector('.foot');
+    var bottom = footEl ? footEl.getBoundingClientRect().bottom : mainEl.getBoundingClientRect().bottom + 30;
+    var h = Math.ceil(bottom) + 32;
     if (h === lastHeight) return;
     lastHeight = h;
     try {
