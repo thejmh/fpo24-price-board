@@ -2,19 +2,110 @@
   "updated_at": "2026-12-21",
   "note": "posts-*.md에 이미 발급·게시된 쿠팡 파트너스 단축 링크만 등록한다. 새 단축 링크는 10시 루틴에서 상품 선정 시 발급해 여기에 추가한다.",
   "links": [
-    {"product_id": "1080383071", "item_id": "2032506321", "name": "켈슨 크리스마스 럭셔리 웨이퍼 선물세트 그린", "url": "https://link.coupang.com/a/jwgmRE3gzs", "issued_at": "2026-12-16"},
-    {"product_id": "9696475093", "item_id": "29003526429", "name": "필로앤트 눈마사지기 온열 접이식 눈안마기", "url": "https://link.coupang.com/a/jwgqAOt2ce", "issued_at": "2026-12-16"},
-    {"product_id": "8204354256", "item_id": "23453326814", "name": "크리스마스 오너먼트 트리장식 올인원 풀세트 100P", "url": "https://link.coupang.com/a/jwgsK7SPLw", "issued_at": "2026-12-16"},
-    {"product_id": "7562860708", "item_id": "23343513542", "name": "크리스마스 워터볼 스노우볼 무드등 랜턴 레드 산타", "url": "https://link.coupang.com/a/jwgvjyrUaW", "issued_at": "2026-12-16"},
-    {"product_id": "8444454770", "item_id": "24427916664", "name": "Holotap 크리스마스 가랜드 LED 인테리어 벽장식 세트", "url": "https://link.coupang.com/a/jwgxmTYqUC", "issued_at": "2026-12-16"},
-    {"product_id": "8391180879", "item_id": "24963749598", "name": "뉴케어 올프로틴 고소한맛, 245ml, 24개", "url": "https://link.coupang.com/a/jxMyzsCNMq", "issued_at": "2026-12-17"},
-    {"product_id": "9150828084", "item_id": "29309177007", "name": "HanilMedical 탄소열선 고급 전기요 HL-D205(25), 북극곰, L", "url": "https://link.coupang.com/a/jxMAiZY4aa", "issued_at": "2026-12-17"},
-    {"product_id": "9196345662", "item_id": "27146244203", "name": "단미 고구마 듀얼 손난로 보조배터리 전기 핫팩 충전식 주머니 난로 2p, 밤고구마, DA-SPOTATO", "url": "https://link.coupang.com/a/jzqEWhr0Gi", "issued_at": "2026-12-18"},
-    {"product_id": "8245824385", "item_id": "27239055720", "name": "조지아 크래프트 아메리카노, 470ml, 24개", "url": "https://link.coupang.com/a/jzqGQ1ABIy", "issued_at": "2026-12-18"},
-    {"product_id": "6980895530", "item_id": "25382376847", "name": "일리윤 세라마이드 아토 집중 바디크림 무향, 500ml, 1개", "url": "https://link.coupang.com/a/jA5vwN44bY", "issued_at": "2026-12-19"},
-    {"product_id": "9334546684", "item_id": "27678577445", "name": "센소브라이트 오리지널 시린이 브라이팅 치약, 100g, 5개", "url": "https://link.coupang.com/a/jA5xwo4OOq", "issued_at": "2026-12-19"},
-    {"product_id": "8276935584", "item_id": "26576680004", "name": "다우니 초고농축 호텔 컬렉션 섬유유연제 미스티크 리필, 4.1L, 1개", "url": "https://link.coupang.com/a/jCKrBn5bPM", "issued_at": "2026-12-20"},
-    {"product_id": "8243987922", "item_id": "29304533833", "name": "비비고 한우사골곰탕, 500g, 20개", "url": "https://link.coupang.com/a/jCKtvxbGuG", "issued_at": "2026-12-20"},
-    {"product_id": "9690925995", "item_id": "28983839130", "name": "현대모비스 올뉴K7/프리미어 공용(16년2월 이후) 순정 와이퍼 리필고무 좌우세트 순정품", "url": "https://link.coupang.com/a/jEiHtiuRs4", "issued_at": "2026-12-21"}
+    {
+      "product_id": "1080383071",
+      "item_id": "2032506321",
+      "name": "켈슨 크리스마스 럭셔리 웨이퍼 선물세트 그린",
+      "url": "https://link.coupang.com/a/jwgmRE3gzs",
+      "issued_at": "2026-12-16"
+    },
+    {
+      "product_id": "9696475093",
+      "item_id": "29003526429",
+      "name": "필로앤트 눈마사지기 온열 접이식 눈안마기",
+      "url": "https://link.coupang.com/a/jwgqAOt2ce",
+      "issued_at": "2026-12-16"
+    },
+    {
+      "product_id": "8204354256",
+      "item_id": "23453326814",
+      "name": "크리스마스 오너먼트 트리장식 올인원 풀세트 100P",
+      "url": "https://link.coupang.com/a/jwgsK7SPLw",
+      "issued_at": "2026-12-16"
+    },
+    {
+      "product_id": "7562860708",
+      "item_id": "23343513542",
+      "name": "크리스마스 워터볼 스노우볼 무드등 랜턴 레드 산타",
+      "url": "https://link.coupang.com/a/jwgvjyrUaW",
+      "issued_at": "2026-12-16"
+    },
+    {
+      "product_id": "8444454770",
+      "item_id": "24427916664",
+      "name": "Holotap 크리스마스 가랜드 LED 인테리어 벽장식 세트",
+      "url": "https://link.coupang.com/a/jwgxmTYqUC",
+      "issued_at": "2026-12-16"
+    },
+    {
+      "product_id": "8391180879",
+      "item_id": "24963749598",
+      "name": "뉴케어 올프로틴 고소한맛, 245ml, 24개",
+      "url": "https://link.coupang.com/a/jxMyzsCNMq",
+      "issued_at": "2026-12-17"
+    },
+    {
+      "product_id": "9150828084",
+      "item_id": "29309177007",
+      "name": "HanilMedical 탄소열선 고급 전기요 HL-D205(25), 북극곰, L",
+      "url": "https://link.coupang.com/a/jxMAiZY4aa",
+      "issued_at": "2026-12-17"
+    },
+    {
+      "product_id": "9196345662",
+      "item_id": "27146244203",
+      "name": "단미 고구마 듀얼 손난로 보조배터리 전기 핫팩 충전식 주머니 난로 2p, 밤고구마, DA-SPOTATO",
+      "url": "https://link.coupang.com/a/jzqEWhr0Gi",
+      "issued_at": "2026-12-18"
+    },
+    {
+      "product_id": "8245824385",
+      "item_id": "27239055720",
+      "name": "조지아 크래프트 아메리카노, 470ml, 24개",
+      "url": "https://link.coupang.com/a/jzqGQ1ABIy",
+      "issued_at": "2026-12-18"
+    },
+    {
+      "product_id": "6980895530",
+      "item_id": "25382376847",
+      "name": "일리윤 세라마이드 아토 집중 바디크림 무향, 500ml, 1개",
+      "url": "https://link.coupang.com/a/jA5vwN44bY",
+      "issued_at": "2026-12-19"
+    },
+    {
+      "product_id": "9334546684",
+      "item_id": "27678577445",
+      "name": "센소브라이트 오리지널 시린이 브라이팅 치약, 100g, 5개",
+      "url": "https://link.coupang.com/a/jA5xwo4OOq",
+      "issued_at": "2026-12-19"
+    },
+    {
+      "product_id": "8276935584",
+      "item_id": "26576680004",
+      "name": "다우니 초고농축 호텔 컬렉션 섬유유연제 미스티크 리필, 4.1L, 1개",
+      "url": "https://link.coupang.com/a/jCKrBn5bPM",
+      "issued_at": "2026-12-20"
+    },
+    {
+      "product_id": "8243987922",
+      "item_id": "29304533833",
+      "name": "비비고 한우사골곰탕, 500g, 20개",
+      "url": "https://link.coupang.com/a/jCKtvxbGuG",
+      "issued_at": "2026-12-20"
+    },
+    {
+      "product_id": "9690925995",
+      "item_id": "28983839130",
+      "name": "현대모비스 올뉴K7/프리미어 공용(16년2월 이후) 순정 와이퍼 리필고무 좌우세트 순정품",
+      "url": "https://link.coupang.com/a/jEiHtiuRs4",
+      "issued_at": "2026-12-21"
+    },
+    {
+      "product_id": "9814502184",
+      "item_id": "29393613702",
+      "name": "쿠첸 더 핏 슬림 전기압력밥솥 10인용, CRS-FSWD1040W, WHITE",
+      "url": "https://link.coupang.com/a/jEkxXfcVwq",
+      "issued_at": "2026-12-21"
+    }
   ]
 }
