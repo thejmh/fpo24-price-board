@@ -13,6 +13,22 @@
   var loadingEl = $('loading');
   var errorEl = $('error');
   var updatedEl = $('updated-at');
+  var lastHeight = 0;
+
+  // Blogger 페이지 iframe 안에 들어갔을 때 부모가 높이를 맞출 수 있게 알려준다
+  function postHeight() {
+    if (window.parent === window) return;
+    var mainEl = document.querySelector('main.wrap');
+    if (!mainEl) return;
+    var h = Math.ceil(mainEl.getBoundingClientRect().bottom) + 20;
+    if (h === lastHeight) return;
+    lastHeight = h;
+    try {
+      window.parent.postMessage({ type: 'fpo24-price-board-height', height: h }, '*');
+    } catch (e) {}
+  }
+
+  window.addEventListener('resize', function () { setTimeout(postHeight, 50); });
 
   function esc(s) {
     return String(s == null ? '' : s)
@@ -196,6 +212,8 @@
     renderSummary(items.length);
     listEl.innerHTML = items.map(itemHtml).join('');
     emptyEl.hidden = items.length !== 0;
+    requestAnimationFrame(postHeight);
+    setTimeout(postHeight, 250);
   }
 
   function toggleRow(row) {
@@ -217,6 +235,8 @@
     }
     state.open[id] = willOpen;
     row.setAttribute('aria-expanded', willOpen ? 'true' : 'false');
+    requestAnimationFrame(postHeight);
+    setTimeout(postHeight, 50);
   }
 
   tabsEl.addEventListener('click', function (e) {
