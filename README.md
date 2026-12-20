@@ -3,8 +3,15 @@
 `fpo24.blogspot.com`의 "가격추적" 페이지에 iframe으로 넣는 공개 가격 보드입니다.
 
 - 공개 주소: https://thejmh.github.io/fpo24-price-board/
+- 블로그 페이지: https://fpo24.blogspot.com/p/blog-page.html (제목 "가격추적", 상단 메뉴에 링크 추가됨)
 - 데이터 원본: 비공개 저장소 `thejmh/CUPANG_PRICE_FLOW`의 `data/snapshots/YYYY-MM-DD.json` (매일 09:00 루틴이 푸시)
 - 정적 사이트라 서버 코드는 없고, `index.html`이 `data/board.json`을 fetch해서 그립니다.
+
+## Blogger 페이지에 넣는 방법 (이미 적용됨)
+
+Blogger 페이지 본문에 `blogger-page-body.html` 내용을 HTML 스니펫으로 넣었다. iframe은 `width:100%; border:0`이고, 보드 페이지가 `postMessage({type:'fpo24-price-board-height', height})`로 콘텐츠 높이를 알려주면 부모 페이지 스크립트가 iframe 높이를 맞춘다(내부 스크롤바 없이 블로그 페이지가 그대로 길어진다). 보드 폭이 820px 이하(블로그 본문 770px 포함)면 목록형 레이아웃으로 바뀐다.
+
+블로그 페이지 댓글 읽기: Blogger 대시보드 → 댓글 (`https://www.blogger.com/blog/comments/2696178810825541975`) 또는 공개 댓글 피드 `https://fpo24.blogspot.com/feeds/740667123382838843/comments/default?alt=json` (페이지 ID `740667123382838843`). 댓글로 요청된 상품은 `data/custom_items.json`에 추가한다.
 
 ## 구조
 
