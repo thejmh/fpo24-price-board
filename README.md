@@ -28,7 +28,8 @@ python3 work/fpo24-price-board/scripts/export_public_board.py \
   --board-dir work/fpo24-price-board --push
 ```
 
-- `--push`를 주면 `data/board.json`이 바뀐 경우에만 `data: update price board (YYYY-MM-DD)` 커밋으로 푸시합니다. (GitHub Pages 반영까지 보통 1분 내외)
+- `--push`를 주면 `data/board.json`이 바뀐 경우에만 `data: update price board (YYYY-MM-DD)` 커밋으로 푸시합니다. (`main`과 GitHub Pages가 서빙하는 `gh-pages` 브랜치에 같은 커밋을 함께 푸시) GitHub Pages 반영까지 보통 1분 내외
+- GitHub Pages 설정: Settings → Pages → Deploy from a branch → `gh-pages` / `/ (root)` (저장소에 `gh-pages` 브랜치를 만들면 자동으로 켜져 `build_type: legacy`, 소스 `gh-pages /`로 서빙된다. 소스를 `main`으로 바꾸면 스크립트의 `HEAD:gh-pages` 푸시는 그대로 남아 있어도 해가 없다)
 - 새 상품의 단축 링크가 발급되면 `data/short_links.json`의 `links`에 추가합니다. 등록된 상품은 `보러가기`가 제휴 단축 링크로 나가고, 나머지는 쿠팡 상품 URL로 나갑니다.
 - 블로그 댓글로 추적 요청이 들어온 상품은 `data/custom_items.json`의 `items`에 `{"product_id": "..."}`를 넣어 두면 최신 스냅샷에 있을 때 보드 맨 위에 "요청" 표시로 고정됩니다.
 

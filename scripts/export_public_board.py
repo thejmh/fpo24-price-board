@@ -308,6 +308,8 @@ def git_push(board_dir: Path, out_rel: str, board: dict) -> None:
         ("git", "commit", "-m", f"data: update price board ({board['latest_date']})"),
         ("git", "pull", "--rebase", "--autostash", "origin", "HEAD"),
         ("git", "push", "origin", "HEAD"),
+        # GitHub Pages는 gh-pages 브랜드를 서빙한다(main과 같은 커밋 유지)
+        ("git", "push", "origin", "HEAD:gh-pages"),
     ):
         r = run(*args)
         if r.returncode != 0:
