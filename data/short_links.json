@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21",
+  "updated_at": "2026-12-22",
   "note": "posts-*.md에 이미 발급·게시된 쿠팡 파트너스 단축 링크만 등록한다. 새 단축 링크는 10시 루틴에서 상품 선정 시 발급해 여기에 추가한다.",
   "links": [
     {
@@ -106,6 +106,13 @@
       "name": "쿠첸 더 핏 슬림 전기압력밥솥 10인용, CRS-FSWD1040W, WHITE",
       "url": "https://link.coupang.com/a/jEkxXfcVwq",
       "issued_at": "2026-12-21"
+    },
+    {
+      "product_id": "7989173781",
+      "item_id": "22652119320",
+      "name": "AHC 프로 샷 콜라 쥬비네이션 리프트 4 인트라 세럼, 40ml, 2개",
+      "url": "https://link.coupang.com/a/jFZGX24VUG",
+      "issued_at": "2026-12-22"
     }
   ]
 }
